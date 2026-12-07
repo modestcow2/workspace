@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:08:29 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:03:00 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -27,17 +27,6 @@
       "mapy": "375748513"
     },
     {
-      "title": "쇼쿠도 합",
-      "link": "https://app.catchtable.co.kr/ct/shop/shokudo_hab",
-      "category": "음식점>일식>일식당",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 적선동 15 1층",
-      "roadAddress": "서울특별시 종로구 사직로 137-17 1층",
-      "mapx": "1269735847",
-      "mapy": "375763322"
-    },
-    {
       "title": "동해도 광화문점",
       "link": "https://www.instagram.com/donghaedo1987",
       "category": "음식점>일식>일식당",
@@ -49,15 +38,26 @@
       "mapy": "375684296"
     },
     {
-      "title": "이안초밥 안녕인사동점",
-      "link": "https://www.instagram.com/sushi_ian.kr/?hl=ko",
+      "title": "미진일식",
+      "link": "",
+      "category": "음식점>일식>일식당",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 중구 다동 170-1 B1층 을지로 맛집 미진일식",
+      "roadAddress": "서울특별시 중구 다동길 16 B1층 을지로 맛집 미진일식",
+      "mapx": "1269802168",
+      "mapy": "375677739"
+    },
+    {
+      "title": "코끼리초밥 광화문점",
+      "link": "https://blog.naver.com/kokirisushi",
       "category": "음식점>일식>초밥,롤",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 관훈동 155-2 지상 M층 5,6번매장",
-      "roadAddress": "서울특별시 종로구 인사동길 49 지상 M층 5,6번매장",
-      "mapx": "1269835556",
-      "mapy": "375744663"
+      "address": "서울특별시 종로구 세종로 100 지하1층 B109-5호",
+      "roadAddress": "서울특별시 종로구 세종대로 178 지하1층 B109-5호",
+      "mapx": "1269778819",
+      "mapy": "375721535"
     }
   ]
 }

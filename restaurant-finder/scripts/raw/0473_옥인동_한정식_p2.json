@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:09:51 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:05:09 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -16,17 +16,6 @@
       "mapy": "375814609"
     },
     {
-      "title": "목련나무집",
-      "link": "",
-      "category": "한식>한정식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 효자동 58",
-      "roadAddress": "서울특별시 종로구 자하문로 74",
-      "mapx": "1269708726",
-      "mapy": "375824927"
-    },
-    {
       "title": "일품진진수라 광화문점",
       "link": "http://www.jinjinsura.com",
       "category": "한식>한정식",
@@ -40,13 +29,13 @@
     {
       "title": "도취 하녹식당",
       "link": "https://app.catchtable.co.kr/ct/shop/dochwi",
-      "category": "한식>한정식",
+      "category": "음식점>한식",
       "description": "",
       "telephone": "",
       "address": "서울특별시 종로구 필운동 118 1층 도취 하녹식당",
       "roadAddress": "서울특별시 종로구 사직로9가길 12 1층 도취 하녹식당",
-      "mapx": "1269688756",
-      "mapy": "375768581"
+      "mapx": "1269688434",
+      "mapy": "375768396"
     },
     {
       "title": "설가온",
@@ -58,6 +47,17 @@
       "roadAddress": "서울특별시 종로구 세종대로 175 세종문화회관 지하1층 설가온",
       "mapx": "1269759463",
       "mapy": "375726222"
+    },
+    {
+      "title": "사발",
+      "link": "https://app.catchtable.co.kr/ct/shop/sabal_?from=share&type=DINING",
+      "category": "음식점>한식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 내수동 72 경희궁의아침 3단지 사발 142호",
+      "roadAddress": "서울특별시 종로구 사직로8길 34 경희궁의아침 3단지 사발 142호",
+      "mapx": "1269724791",
+      "mapy": "375735857"
     }
   ]
 }

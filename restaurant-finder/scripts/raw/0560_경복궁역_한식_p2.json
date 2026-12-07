@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:10:32 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:06:14 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -18,7 +18,7 @@
     {
       "title": "잘빠진메밀 서촌 본점",
       "link": "https://smartstore.naver.com/jalppajin-mill",
-      "category": "한식>막국수",
+      "category": "음식점>한식",
       "description": "",
       "telephone": "",
       "address": "서울특별시 종로구 통인동 120",
@@ -27,37 +27,37 @@
       "mapy": "375796715"
     },
     {
-      "title": "옹시미 경복궁점",
-      "link": "https://blog.naver.com/omgseemegbg",
-      "category": "한식>칼국수,만두",
+      "title": "온지음 레스토랑",
+      "link": "https://app.catchtable.co.kr/ct/shop/onjiumrestaurant",
+      "category": "음식점>한식",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 내자동 29-2 1층",
-      "roadAddress": "서울특별시 종로구 사직로 105 1층",
-      "mapx": "1269705376",
-      "mapy": "375762516"
+      "address": "서울특별시 종로구 창성동 17-1 온지음 4층",
+      "roadAddress": "서울특별시 종로구 효자로 49 온지음 4층",
+      "mapx": "1269734438",
+      "mapy": "375804848"
     },
     {
-      "title": "통의동 국빈관 <b>경복궁역</b>점",
-      "link": "https://app.catchtable.co.kr/ct/shop/tonguidong_kukbingwan",
-      "category": "한식>소고기구이",
+      "title": "뼈탄집 서촌본점",
+      "link": "http://www.bornpig.co.kr/index2.php",
+      "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 통의동 38 1층",
-      "roadAddress": "서울특별시 종로구 자하문로2길 17-4 1층",
-      "mapx": "1269738782",
-      "mapy": "375766155"
+      "address": "서울특별시 종로구 내자동 9-2",
+      "roadAddress": "서울특별시 종로구 자하문로1길 13",
+      "mapx": "1269717062",
+      "mapy": "375764468"
     },
     {
-      "title": "토속촌 삼계탕",
-      "link": "http://www.tosokchon.co.kr/",
-      "category": "한식>백숙,삼계탕",
+      "title": "파루 닭한마리",
+      "link": "https://www.instagram.com/paru.seoul/",
+      "category": "한식>닭요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 체부동 85-1 토속촌",
-      "roadAddress": "서울특별시 종로구 자하문로5길 5 토속촌",
-      "mapx": "1269716148",
-      "mapy": "375776587"
+      "address": "서울특별시 종로구 적선동 13-1 1층",
+      "roadAddress": "서울특별시 종로구 사직로 137-11 1층",
+      "mapx": "1269737766",
+      "mapy": "375762128"
     }
   ]
 }

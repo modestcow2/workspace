@@ -1,12 +1,12 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:51 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:14:42 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
     {
       "title": "대보정 서울<b>시청</b>역점",
-      "link": "https://www.instagram.com/daebojung/",
+      "link": "https://gowoofnb.com/",
       "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
@@ -16,15 +16,15 @@
       "mapy": "375613584"
     },
     {
-      "title": "스시 <b>오마카세</b> 미나미 구월점",
+      "title": "텐까",
       "link": "",
-      "category": "음식점>일식>초밥,롤",
+      "category": "음식점>일식>일식당",
       "description": "",
       "telephone": "",
-      "address": "인천광역시 남동구 구월동 1133-3 1층 103, 104호 전화(032)422-6580",
-      "roadAddress": "인천광역시 남동구 인주대로591번길 74 1층 103, 104호 전화(032)422-6580",
-      "mapx": "1267031168",
-      "mapy": "374533849"
+      "address": "서울특별시 중구 순화동 217 102동 로비층 B122호",
+      "roadAddress": "서울특별시 중구 서소문로9길 28 102동 로비층 B122호",
+      "mapx": "1269701462",
+      "mapy": "375637151"
     },
     {
       "title": "스시화정",
@@ -38,26 +38,26 @@
       "mapy": "375629054"
     },
     {
+      "title": "스시 <b>오마카세</b> 미나미 구월점",
+      "link": "",
+      "category": "음식점>일식>초밥,롤",
+      "description": "",
+      "telephone": "",
+      "address": "인천광역시 남동구 구월동 1133-3 1층 103, 104호 전화(032)422-6580",
+      "roadAddress": "인천광역시 남동구 인주대로591번길 74 1층 103, 104호 전화(032)422-6580",
+      "mapx": "1267031168",
+      "mapy": "374533849"
+    },
+    {
       "title": "모미지",
       "link": "https://app.catchtable.co.kr/ct/shop/momiji_official",
       "category": "음식점>일식>일식당",
       "description": "",
       "telephone": "",
-      "address": "경기도 화성시 만세구 남양읍 남양리 2282",
+      "address": "경기도 화성시 만세구 남양읍 남양리 2282 2층 202호",
       "roadAddress": "경기도 화성시 만세구 남양읍 시청로32번길 4 2층 202호",
       "mapx": "1268195241",
       "mapy": "372065534"
-    },
-    {
-      "title": "우와인",
-      "link": "https://www.instagram.com/woowine_suwon/",
-      "category": "한식>육류,고기요리",
-      "description": "",
-      "telephone": "",
-      "address": "경기도 수원시 팔달구 인계동 1115-6 정건빌딩 1층 102-2호",
-      "roadAddress": "경기도 수원시 팔달구 인계로166번길 37 정건빌딩 1층 102-2호",
-      "mapx": "1270352302",
-      "mapy": "372645875"
     }
   ]
 }

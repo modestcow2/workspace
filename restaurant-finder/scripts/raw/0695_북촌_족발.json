@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:11:35 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:07:54 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "천하보쌈",
-      "link": "http://instagram.com/chunhabs_official",
-      "category": "한식>족발,보쌈",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 원서동 144 천하보쌈",
-      "roadAddress": "서울특별시 종로구 창덕궁1길 8 천하보쌈",
-      "mapx": "1269888545",
-      "mapy": "375794396"
-    },
     {
       "title": "정담은보쌈 <b>북촌</b>점",
       "link": "http://jungdamun-bukchon.com",
@@ -25,6 +14,17 @@
       "roadAddress": "서울특별시 종로구 계동길 33-9",
       "mapx": "1269861281",
       "mapy": "375788056"
+    },
+    {
+      "title": "천하보쌈",
+      "link": "http://instagram.com/chunhabs_official",
+      "category": "한식>족발,보쌈",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 원서동 144 천하보쌈",
+      "roadAddress": "서울특별시 종로구 창덕궁1길 8 천하보쌈",
+      "mapx": "1269888545",
+      "mapy": "375794396"
     },
     {
       "title": "권사부순대국 삼청점",
@@ -39,7 +39,7 @@
     },
     {
       "title": "콘타이 안국점",
-      "link": "https://www.instagram.com/konthai.official",
+      "link": "https://www.instagram.com/kun_1588",
       "category": "음식점>태국음식",
       "description": "",
       "telephone": "",

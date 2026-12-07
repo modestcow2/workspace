@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:13:29 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:10:55 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -27,15 +27,15 @@
       "mapy": "375801579"
     },
     {
-      "title": "중국",
-      "link": "",
+      "title": "한양중식 종로점",
+      "link": "http://www.instagram.com/haanyang/",
       "category": "중식>중식당",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 청운동 59-1",
-      "roadAddress": "서울특별시 종로구 자하문로33길 2",
-      "mapx": "1269697482",
-      "mapy": "375861990"
+      "address": "서울특별시 종로구 종로2가 6 종로타워 지하 2층 한양중식",
+      "roadAddress": "서울특별시 종로구 종로 51 종로타워 지하 2층 한양중식",
+      "mapx": "1269836975",
+      "mapy": "375706386"
     },
     {
       "title": "무탄 광화문점",
@@ -49,15 +49,15 @@
       "mapy": "375696647"
     },
     {
-      "title": "한양중식 종로점",
-      "link": "http://www.instagram.com/haanyang/",
+      "title": "중국",
+      "link": "",
       "category": "중식>중식당",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 종로2가 6 종로타워 지하 2층 한양중식",
-      "roadAddress": "서울특별시 종로구 종로 51 종로타워 지하 2층 한양중식",
-      "mapx": "1269836975",
-      "mapy": "375706386"
+      "address": "서울특별시 종로구 청운동 59-1",
+      "roadAddress": "서울특별시 종로구 자하문로33길 2",
+      "mapx": "1269697482",
+      "mapy": "375861990"
     }
   ]
 }

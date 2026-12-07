@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:14:27 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:12:29 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "옐로우쿡",
-      "link": "http://www.yellowcook.com",
-      "category": "음식점>일식>돈가스",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 통의동 104 1층",
-      "roadAddress": "서울특별시 종로구 자하문로 32 1층",
-      "mapx": "1269717441",
-      "mapy": "375789833"
-    },
     {
       "title": "김밥천국",
       "link": "",
@@ -25,17 +14,6 @@
       "roadAddress": "서울특별시 종로구 자하문로 3 1층 김밥천국",
       "mapx": "1269723453",
       "mapy": "375764321"
-    },
-    {
-      "title": "준카츠",
-      "link": "",
-      "category": "음식점>일식>돈가스",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 적선동 80 지하1층 70호",
-      "roadAddress": "서울특별시 종로구 사직로 130 지하1층 70호",
-      "mapx": "1269733437",
-      "mapy": "375753767"
     },
     {
       "title": "오봉카츠",
@@ -49,15 +27,37 @@
       "mapy": "375777902"
     },
     {
-      "title": "리김밥 케이트윈타워점",
+      "title": "정류장",
       "link": "",
-      "category": "음식점>한식",
+      "category": "음식점>일식>우동,소바",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 중학동 19 더케이트윈타워 B1층",
-      "roadAddress": "서울특별시 종로구 종로1길 50 더케이트윈타워 B1층",
-      "mapx": "1269790252",
-      "mapy": "375747276"
+      "address": "서울특별시 종로구 내자동 11-1 1층",
+      "roadAddress": "서울특별시 종로구 사직로 115 1층",
+      "mapx": "1269715540",
+      "mapy": "375762389"
+    },
+    {
+      "title": "준카츠",
+      "link": "",
+      "category": "음식점>일식>돈가스",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 적선동 80 지하1층 70호",
+      "roadAddress": "서울특별시 종로구 사직로 130 지하1층 70호",
+      "mapx": "1269733437",
+      "mapy": "375753767"
+    },
+    {
+      "title": "미카야",
+      "link": "https://www.instagram.com/mikayatable_",
+      "category": "음식점>일식>일식당",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 적선동 80 적선현대빌딩",
+      "roadAddress": "서울특별시 종로구 사직로 130 적선현대빌딩",
+      "mapx": "1269733152",
+      "mapy": "375753857"
     }
   ]
 }

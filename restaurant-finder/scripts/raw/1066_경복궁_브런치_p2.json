@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:14:29 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:12:33 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -12,8 +12,8 @@
       "telephone": "",
       "address": "서울특별시 종로구 통의동 35-21",
       "roadAddress": "서울특별시 종로구 자하문로4길 21-9",
-      "mapx": "1269735061",
-      "mapy": "375779155"
+      "mapx": "1269735439",
+      "mapy": "375777477"
     },
     {
       "title": "애즈라이크 서촌",
@@ -27,28 +27,6 @@
       "mapy": "375783143"
     },
     {
-      "title": "카페보안",
-      "link": "https://www.instagram.com/cafe_boan",
-      "category": "음식점>카페,디저트",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 통의동 2-1 1층",
-      "roadAddress": "서울특별시 종로구 효자로 33 1층",
-      "mapx": "1269736794",
-      "mapy": "375789855"
-    },
-    {
-      "title": "쁘띠통",
-      "link": "https://smartstore.naver.com/petittong",
-      "category": "음식점>카페,디저트",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 통의동 25-16 쁘띠통",
-      "roadAddress": "서울특별시 종로구 자하문로6길 11-9 쁘띠통",
-      "mapx": "1269726116",
-      "mapy": "375785701"
-    },
-    {
       "title": "팔발라 삼청본점",
       "link": "https://app.catchtable.co.kr/ct/shop/Y2F0Y2hfRkFreVJOak4xWThFVFJlaDdUSDVJUT09",
       "category": "음식점>프랑스음식",
@@ -58,6 +36,28 @@
       "roadAddress": "서울특별시 종로구 삼청로 61",
       "mapx": "1269806419",
       "mapy": "375813350"
+    },
+    {
+      "title": "카페마마스 광화문점",
+      "link": "https://www.instagram.com/cafemamas.kr/",
+      "category": "음식점>양식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 중학동 19 더 케이트윈타워 1층",
+      "roadAddress": "서울특별시 종로구 종로1길 50 더 케이트윈타워 1층",
+      "mapx": "1269791966",
+      "mapy": "375746798"
+    },
+    {
+      "title": "이도림 세종대왕 생가터 광화문 서촌 본점",
+      "link": "https://www.instagram.com/leedorim.seoul/",
+      "category": "음식점>카페,디저트",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 통인동 118-2 이도림 세종대왕 생가터 광화문 서촌 본점",
+      "roadAddress": "서울특별시 종로구 자하문로 43 이도림 세종대왕 생가터 광화문 서촌 본점",
+      "mapx": "1269710879",
+      "mapy": "375799483"
     }
   ]
 }

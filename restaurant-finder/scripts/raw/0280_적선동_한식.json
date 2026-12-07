@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:08:20 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:02:46 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -14,6 +14,17 @@
       "roadAddress": "서울특별시 종로구 사직로 127-14 2층",
       "mapx": "1269730650",
       "mapy": "375761905"
+    },
+    {
+      "title": "파루 닭한마리",
+      "link": "https://www.instagram.com/paru.seoul/",
+      "category": "한식>닭요리",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 적선동 13-1 1층",
+      "roadAddress": "서울특별시 종로구 사직로 137-11 1층",
+      "mapx": "1269737766",
+      "mapy": "375762128"
     },
     {
       "title": "인왕산호랭이주막",
@@ -47,17 +58,6 @@
       "roadAddress": "서울특별시 종로구 사직로 130 지하1층 통영굴밥",
       "mapx": "1269733152",
       "mapy": "375753857"
-    },
-    {
-      "title": "소풍 독립문역점",
-      "link": "",
-      "category": "한식>소고기구이",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 사직동 304-15 1층",
-      "roadAddress": "서울특별시 종로구 사직로 49-10 1층",
-      "mapx": "1269649269",
-      "mapy": "375737152"
     }
   ]
 }

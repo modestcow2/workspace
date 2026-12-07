@@ -1,9 +1,31 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:00 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:13:22 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
+    {
+      "title": "리정원 연희점",
+      "link": "",
+      "category": "한식>육류,고기요리",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 서대문구 연희동 193-16",
+      "roadAddress": "서울특별시 서대문구 연희맛로 4",
+      "mapx": "1269286012",
+      "mapy": "375658224"
+    },
+    {
+      "title": "구이마을 본점",
+      "link": "",
+      "category": "한식>돼지고기구이",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 서대문구 창천동 57-6 1층",
+      "roadAddress": "서울특별시 서대문구 연세로5가길 32 1층",
+      "mapx": "1269349009",
+      "mapy": "375573855"
+    },
     {
       "title": "설레임<b>삼겹살</b> 신촌점",
       "link": "",
@@ -16,48 +38,26 @@
       "mapy": "375572216"
     },
     {
-      "title": "신촌고기창고",
-      "link": "https://app.catchtable.co.kr/ct/shop/sinchongogichanggo?from=share&type=DINING",
+      "title": "한옥그레이스",
+      "link": "https://www.instagram.com/hanok_grace",
       "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 창천동 52-78",
-      "roadAddress": "서울특별시 서대문구 연세로7길 34-4",
-      "mapx": "1269350635",
-      "mapy": "375578649"
+      "address": "서울특별시 서대문구 충정로2가 16-20",
+      "roadAddress": "서울특별시 서대문구 통일로9안길 28-5",
+      "mapx": "1269651519",
+      "mapy": "375660199"
     },
     {
-      "title": "구이마을",
-      "link": "",
-      "category": "한식>돼지고기구이",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 서대문구 창천동 57-6",
-      "roadAddress": "서울특별시 서대문구 연세로5가길 32",
-      "mapx": "1269349009",
-      "mapy": "375573855"
-    },
-    {
-      "title": "리정원 연희점",
-      "link": "",
+      "title": "슭돈 이대역본점",
+      "link": "https://www.instagram.com/ssgdon_official",
       "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 연희동 193-16",
-      "roadAddress": "서울특별시 서대문구 연희맛로 4",
-      "mapx": "1269286242",
-      "mapy": "375658550"
-    },
-    {
-      "title": "리정원 신촌점",
-      "link": "",
-      "category": "한식>육류,고기요리",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 서대문구 창천동 9-26 1층 리정원",
-      "roadAddress": "서울특별시 서대문구 명물길 59 1층 리정원",
-      "mapx": "1269393882",
-      "mapy": "375591466"
+      "address": "서울특별시 서대문구 대현동 40-39 1층 슭돈 이대역본점",
+      "roadAddress": "서울특별시 서대문구 신촌로 169 1층 슭돈 이대역본점",
+      "mapx": "1269448684",
+      "mapy": "375569135"
     }
   ]
 }

@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:16:59 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:16:32 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "쿠아타이푸드",
-      "link": "",
-      "category": "음식점>태국음식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 종로1가 24 지하2층, B208-1",
-      "roadAddress": "서울특별시 종로구 종로 19 지하2층, B208-1",
-      "mapx": "1269798875",
-      "mapy": "375706203"
-    },
     {
       "title": "풍황",
       "link": "",
@@ -36,6 +25,17 @@
       "roadAddress": "서울특별시 종로구 종로 19 제지하1층 비124-1호",
       "mapx": "1269798606",
       "mapy": "375708344"
+    },
+    {
+      "title": "쿠아타이푸드",
+      "link": "",
+      "category": "음식점>태국음식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 종로1가 24 지하2층, B208-1",
+      "roadAddress": "서울특별시 종로구 종로 19 지하2층, B208-1",
+      "mapx": "1269798875",
+      "mapy": "375706203"
     },
     {
       "title": "국수나무 <b>종로</b>르메이에르점",

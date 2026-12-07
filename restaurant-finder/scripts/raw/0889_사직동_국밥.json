@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:13:05 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:10:19 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -16,15 +16,26 @@
       "mapy": "375712514"
     },
     {
-      "title": "아이노가든키친",
-      "link": "",
+      "title": "사발",
+      "link": "https://app.catchtable.co.kr/ct/shop/sabal_?from=share&type=DINING",
       "category": "음식점>한식",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 내수동 110-9 2층",
-      "roadAddress": "서울특별시 종로구 경희궁2길 10 2층",
-      "mapx": "1269712704",
-      "mapy": "375728324"
+      "address": "서울특별시 종로구 내수동 72 경희궁의아침 3단지 사발 142호",
+      "roadAddress": "서울특별시 종로구 사직로8길 34 경희궁의아침 3단지 사발 142호",
+      "mapx": "1269724791",
+      "mapy": "375735857"
+    },
+    {
+      "title": "전주콩나물해장국",
+      "link": "",
+      "category": "한식>국밥",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 내자동 1-3",
+      "roadAddress": "서울특별시 종로구 자하문로 3",
+      "mapx": "1269722639",
+      "mapy": "375765039"
     },
     {
       "title": "광화문뚝감",
@@ -38,26 +49,15 @@
       "mapy": "375720689"
     },
     {
-      "title": "사발",
-      "link": "https://m.booking.naver.com/booking/6/bizes/700305/items/5403470?area=pll",
-      "category": "음식점>한식",
+      "title": "육즙당 광화문점",
+      "link": "https://www.instagram.com/yukzupdang_official",
+      "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 내수동 72 경희궁의아침 3단지 사발 142호",
-      "roadAddress": "서울특별시 종로구 사직로8길 34 경희궁의아침 3단지 사발 142호",
-      "mapx": "1269724791",
-      "mapy": "375735857"
-    },
-    {
-      "title": "탐라순대국감자탕 광화문점",
-      "link": "https://www.instagram.com/tamla_gwanghwamun",
-      "category": "한식>감자탕",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 당주동 170-2 1층",
-      "roadAddress": "서울특별시 종로구 새문안로5길 5-1 1층",
-      "mapx": "1269747400",
-      "mapy": "375708007"
+      "address": "서울특별시 종로구 당주동 42-2 2층",
+      "roadAddress": "서울특별시 종로구 새문안로5길 10-1 2층",
+      "mapx": "1269750174",
+      "mapy": "375712635"
     }
   ]
 }

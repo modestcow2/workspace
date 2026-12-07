@@ -1,9 +1,20 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:13:49 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:11:27 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
+    {
+      "title": "천향",
+      "link": "",
+      "category": "중식>중식당",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 청진동 11-3 2,3층",
+      "roadAddress": "서울특별시 종로구 종로5길 32-3 2,3층",
+      "mapx": "1269807512",
+      "mapy": "375718671"
+    },
     {
       "title": "란저우우육면",
       "link": "",
@@ -14,17 +25,6 @@
       "roadAddress": "서울특별시 종로구 창의문로 138 1층",
       "mapx": "1269652616",
       "mapy": "375928064"
-    },
-    {
-      "title": "넘버원 양꼬치",
-      "link": "",
-      "category": "중식>양꼬치",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 체부동 213 1층,2층",
-      "roadAddress": "서울특별시 종로구 자하문로1길 34 1층,2층",
-      "mapx": "1269705572",
-      "mapy": "375765751"
     },
     {
       "title": "마라공방 종각점",
@@ -39,7 +39,7 @@
     },
     {
       "title": "화산",
-      "link": "https://app.catchtable.co.kr/ct/shop/hwasan",
+      "link": "",
       "category": "술집>요리주점",
       "description": "",
       "telephone": "",

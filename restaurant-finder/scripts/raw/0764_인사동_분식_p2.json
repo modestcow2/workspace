@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:12:07 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:08:46 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -14,17 +14,6 @@
       "roadAddress": "서울특별시 종로구 인사동10길 11-3",
       "mapx": "1269853889",
       "mapy": "375742917"
-    },
-    {
-      "title": "응답한다1988 떡볶이 종로",
-      "link": "",
-      "category": "분식>떡볶이",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 낙원동 288 1층",
-      "roadAddress": "서울특별시 종로구 삼일대로 428 1층",
-      "mapx": "1269879400",
-      "mapy": "375727435"
     },
     {
       "title": "마루자연식김밥",
@@ -58,6 +47,17 @@
       "roadAddress": "서울특별시 종로구 인사동5길 4",
       "mapx": "1269858560",
       "mapy": "375730834"
+    },
+    {
+      "title": "오성방앗간떡볶이 종로점",
+      "link": "",
+      "category": "분식>떡볶이",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 관철동 7-20 2층,3층",
+      "roadAddress": "서울특별시 종로구 삼일대로 383 2층,3층",
+      "mapx": "1269873976",
+      "mapy": "375688952"
     }
   ]
 }

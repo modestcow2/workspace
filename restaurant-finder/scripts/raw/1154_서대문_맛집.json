@@ -1,63 +1,63 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:10 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:13:37 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
     {
-      "title": "유닭스토리 닭한마리 신촌점",
-      "link": "https://blog.naver.com/hotjazz22",
-      "category": "한식>닭요리",
+      "title": "왕건카레 신촌본점",
+      "link": "https://www.instagram.com/wanggeon_curry/",
+      "category": "음식점>일식>카레",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 창천동 18-72 1층",
-      "roadAddress": "서울특별시 서대문구 연세로4길 7 1층",
-      "mapx": "1269374476",
-      "mapy": "375570470"
+      "address": "서울특별시 서대문구 창천동 31-86 1층",
+      "roadAddress": "서울특별시 서대문구 명물길 33 1층",
+      "mapx": "1269382468",
+      "mapy": "375583362"
     },
     {
-      "title": "쟁반집8292 신촌점",
-      "link": "http://www.jbj8292.com",
-      "category": "음식점>한식>육류,고기요리",
+      "title": "댄싱홍콩 신촌점",
+      "link": "https://www.instagram.com/dancing_hongkong.official?igsh=MWVocHRtMmI4bTBlcQ%3D%3D",
+      "category": "중식>중식당",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 창천동 13-21 1층",
-      "roadAddress": "서울특별시 서대문구 연세로4길 27 1층",
-      "mapx": "1269382224",
-      "mapy": "375575882"
+      "address": "서울특별시 서대문구 창천동 2-77 1층 댄싱홍콩",
+      "roadAddress": "서울특별시 서대문구 연세로12길 37-4 1층 댄싱홍콩",
+      "mapx": "1269391153",
+      "mapy": "375592662"
     },
     {
-      "title": "소오",
-      "link": "",
+      "title": "뚜아 연희",
+      "link": "https://www.instagram.com/toa.seoul",
+      "category": "이탈리아음식>스파게티,파스타전문",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 서대문구 연희동 190-19 2층",
+      "roadAddress": "서울특별시 서대문구 연희로11가길 33-3 2층",
+      "mapx": "1269284202",
+      "mapy": "375668391"
+    },
+    {
+      "title": "호코 신촌점",
+      "link": "https://www.instagram.com/hoco.sinchon",
       "category": "음식점>일식>일식당",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 대현동 60-5 1층 소오",
-      "roadAddress": "서울특별시 서대문구 이화여대길 50-10 1층 소오",
-      "mapx": "1269463097",
-      "mapy": "375590868"
+      "address": "서울특별시 서대문구 창천동 2-33 2층",
+      "roadAddress": "서울특별시 서대문구 명물길 41 2층",
+      "mapx": "1269385973",
+      "mapy": "375586667"
     },
     {
-      "title": "멘야소바",
-      "link": "https://www.instagram.com/manyasoba?igsh=MWczZGFwdDNub210OQ==",
-      "category": "음식점>일식>일본식라면",
+      "title": "미도인 신촌",
+      "link": "https://youtube.com/channel/UCxRWfLoFdwXyIU6_yq38uig?si=tpSW48w87J2hWl1f",
+      "category": "음식점>양식",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 대현동 104-39 1층",
-      "roadAddress": "서울특별시 서대문구 연세로2길 83 1층",
-      "mapx": "1269414211",
-      "mapy": "375571680"
-    },
-    {
-      "title": "등촌샤브칼국수 신촌점",
-      "link": "",
-      "category": "음식점>한식>칼국수,만두",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 서대문구 창천동 4-77 1층 등촌샤브칼국수 신촌점",
-      "roadAddress": "서울특별시 서대문구 신촌역로 43 1층 등촌샤브칼국수 신촌점",
-      "mapx": "1269407741",
-      "mapy": "375589692"
+      "address": "서울특별시 서대문구 창천동 31-86 2층",
+      "roadAddress": "서울특별시 서대문구 명물길 33 2층",
+      "mapx": "1269382485",
+      "mapy": "375583862"
     }
   ]
 }

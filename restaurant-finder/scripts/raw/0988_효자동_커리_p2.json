@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:13:53 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:11:35 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "공기식당",
-      "link": "",
-      "category": "음식점>일식>카레",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 통인동 46-5 1층",
-      "roadAddress": "서울특별시 종로구 필운대로6길 20-1 1층",
-      "mapx": "1269695266",
-      "mapy": "375803365"
-    },
     {
       "title": "밥+",
       "link": "https://www.instagram.com/seochon_bob_plus",
@@ -27,15 +16,15 @@
       "mapy": "375804706"
     },
     {
-      "title": "알로이막막",
-      "link": "https://app.catchtable.co.kr/ct/shop/aloeymagmag",
-      "category": "음식점>태국음식",
+      "title": "공기식당",
+      "link": "",
+      "category": "음식점>일식>카레",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 통인동 150-1 1,2층",
-      "roadAddress": "서울특별시 종로구 자하문로7길 30 1,2층",
-      "mapx": "1269705861",
-      "mapy": "375790359"
+      "address": "서울특별시 종로구 통인동 46-5 1층",
+      "roadAddress": "서울특별시 종로구 필운대로6길 20-1 1층",
+      "mapx": "1269695266",
+      "mapy": "375803365"
     },
     {
       "title": "호라파",
@@ -47,6 +36,17 @@
       "roadAddress": "서울특별시 종로구 자하문로 37-1 2층",
       "mapx": "1269711008",
       "mapy": "375793929"
+    },
+    {
+      "title": "알로이막막",
+      "link": "https://app.catchtable.co.kr/ct/shop/aloeymagmag",
+      "category": "음식점>태국음식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 통인동 150-1 1,2층",
+      "roadAddress": "서울특별시 종로구 자하문로7길 30 1,2층",
+      "mapx": "1269705861",
+      "mapy": "375790359"
     },
     {
       "title": "푼크툼",

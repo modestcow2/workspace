@@ -1,17 +1,28 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:12:58 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:10:08 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
     {
-      "title": "보보식당 광화문",
-      "link": "https://app.catchtable.co.kr/ct/shop/paopaorestaurant",
-      "category": "중식>중식당",
+      "title": "광화문옥희",
+      "link": "https://www.instagram.com/gwanghwamun_okhee",
+      "category": "음식점>일식>일식당",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 세종로 100 지하1층",
-      "roadAddress": "서울특별시 종로구 세종대로 178 지하1층",
+      "address": "서울특별시 종로구 세종로 100 B104호",
+      "roadAddress": "서울특별시 종로구 세종대로 178 B104호",
+      "mapx": "1269777422",
+      "mapy": "375721797"
+    },
+    {
+      "title": "키보아츠아츠 광화문",
+      "link": "https://www.instagram.com/keebo.co",
+      "category": "음식점>일식>돈가스",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 세종로 100 KT광화문빌딩 West동 지하1층 B108-1호",
+      "roadAddress": "서울특별시 종로구 세종대로 178 KT광화문빌딩 West동 지하1층 B108-1호",
       "mapx": "1269778819",
       "mapy": "375721535"
     },
@@ -27,13 +38,13 @@
       "mapy": "375721535"
     },
     {
-      "title": "TWG Tea 광화문점",
-      "link": "https://brand.naver.com/twgtea_official",
-      "category": "카페,디저트>홍차전문점",
+      "title": "보보식당 광화문",
+      "link": "https://app.catchtable.co.kr/ct/shop/paopaorestaurant",
+      "category": "중식>중식당",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 세종로 100 KT 광화문 빌딩 West 1층",
-      "roadAddress": "서울특별시 종로구 세종대로 178 KT 광화문 빌딩 West 1층",
+      "address": "서울특별시 종로구 세종로 100 지하1층",
+      "roadAddress": "서울특별시 종로구 세종대로 178 지하1층",
       "mapx": "1269778819",
       "mapy": "375721535"
     },
@@ -45,17 +56,6 @@
       "telephone": "",
       "address": "서울특별시 종로구 세종로 100 지하1층",
       "roadAddress": "서울특별시 종로구 세종대로 178 지하1층",
-      "mapx": "1269778819",
-      "mapy": "375721535"
-    },
-    {
-      "title": "오츠커피 광화문",
-      "link": "https://smartstore.naver.com/oatscoffee",
-      "category": "음식점>카페,디저트",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 세종로 100 2층 213-2호",
-      "roadAddress": "서울특별시 종로구 세종대로 178 2층 213-2호",
       "mapx": "1269778819",
       "mapy": "375721535"
     }

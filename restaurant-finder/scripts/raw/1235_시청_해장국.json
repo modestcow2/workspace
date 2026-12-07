@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:49 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:14:38 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "제주한라해장",
-      "link": "",
-      "category": "한식>해장국",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 중구 순화동 151",
-      "roadAddress": "서울특별시 중구 칠패로 27",
-      "mapx": "1269722870",
-      "mapy": "375600266"
-    },
     {
       "title": "담원순대 <b>시청</b>본점",
       "link": "",
@@ -25,6 +14,17 @@
       "roadAddress": "서울특별시 중구 세종대로9길 52 (서소문동) 1층",
       "mapx": "1269731836",
       "mapy": "375619522"
+    },
+    {
+      "title": "제주한라해장",
+      "link": "",
+      "category": "한식>해장국",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 중구 순화동 151",
+      "roadAddress": "서울특별시 중구 칠패로 27",
+      "mapx": "1269722870",
+      "mapy": "375600266"
     },
     {
       "title": "본뼈감자탕",
@@ -38,6 +38,17 @@
       "mapy": "375622803"
     },
     {
+      "title": "제주은희네<b>해장국</b> 인천<b>시청</b>점",
+      "link": "https://eunhee-cityhall.com/",
+      "category": "한식>해장국",
+      "description": "",
+      "telephone": "",
+      "address": "인천광역시 남동구 구월동 1129-9 우신빌딩 1층",
+      "roadAddress": "인천광역시 남동구 예술로192번길 39 우신빌딩 1층",
+      "mapx": "1267036061",
+      "mapy": "374511750"
+    },
+    {
       "title": "보승회관 <b>시청</b>점",
       "link": "https://www.boseunghall.com/",
       "category": "음식점>한식>국밥",
@@ -47,17 +58,6 @@
       "roadAddress": "서울특별시 중구 세종대로 66",
       "mapx": "1269765651",
       "mapy": "375621823"
-    },
-    {
-      "title": "제주은희네<b>해장국</b> 인천<b>시청</b>점",
-      "link": "",
-      "category": "한식>해장국",
-      "description": "",
-      "telephone": "",
-      "address": "인천광역시 남동구 구월동 1129-9 우신빌딩 1층",
-      "roadAddress": "인천광역시 남동구 예술로192번길 39 우신빌딩 1층",
-      "mapx": "1267036061",
-      "mapy": "374511750"
     }
   ]
 }

@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:06 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:13:31 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "링키지버거 연희본점",
-      "link": "https://www.instagram.com/linkageburger",
-      "category": "음식점>햄버거",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 서대문구 연희동 192-29 1층",
-      "roadAddress": "서울특별시 서대문구 연희로11가길 53 1층",
-      "mapx": "1269274597",
-      "mapy": "375663092"
-    },
     {
       "title": "버거옥 신촌직영점",
       "link": "https://burger-ok.co.kr",
@@ -34,30 +23,41 @@
       "telephone": "",
       "address": "서울특별시 서대문구 창천동 53-21 1층",
       "roadAddress": "서울특별시 서대문구 연세로7안길 39 1층",
-      "mapx": "1269345639",
-      "mapy": "375581394"
+      "mapx": "1269345699",
+      "mapy": "375581767"
     },
     {
-      "title": "센트그릴 BBQ",
-      "link": "http://www.instagram.com/centgrill",
-      "category": "음식점>양식",
+      "title": "자마버거 이대점",
+      "link": "",
+      "category": "음식점>햄버거",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 연희동 188-87 지하 1층 센트그릴",
-      "roadAddress": "서울특별시 서대문구 연희로 89-3 지하 1층 센트그릴",
-      "mapx": "1269299673",
-      "mapy": "375661978"
+      "address": "서울특별시 서대문구 대현동 110-53 1층",
+      "roadAddress": "서울특별시 서대문구 연세로2마길 17 1층",
+      "mapx": "1269421032",
+      "mapy": "375579246"
     },
     {
-      "title": "LORD SANDWICH",
-      "link": "https://www.instagram.com/gallery_lord_sandwich",
-      "category": "음식점>양식",
+      "title": "바스버거 신촌점",
+      "link": "",
+      "category": "양식>햄버거",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 대신동 84-1 1층 LORD SANDWICH",
-      "roadAddress": "서울특별시 서대문구 연대동문길 45 1층 LORD SANDWICH",
-      "mapx": "1269444463",
-      "mapy": "375644415"
+      "address": "서울특별시 서대문구 신촌동 134 아케이드존 B1 바스버거",
+      "roadAddress": "서울특별시 서대문구 연세로 50-1 아케이드존 B1 바스버거",
+      "mapx": "1269380812",
+      "mapy": "375608523"
+    },
+    {
+      "title": "파샤케밥",
+      "link": "",
+      "category": "음식점>터키음식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 서대문구 창천동 52-76 1층",
+      "roadAddress": "서울특별시 서대문구 연세로7안길 31 1층",
+      "mapx": "1269350686",
+      "mapy": "375580491"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:07:18 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:01:10 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -12,19 +12,8 @@
       "telephone": "",
       "address": "서울특별시 종로구 적선동 156",
       "roadAddress": "서울특별시 종로구 새문안로5가길 28 (적선동)",
-      "mapx": "1269736776",
-      "mapy": "375746212"
-    },
-    {
-      "title": "아이엠베이글 광화문점",
-      "link": "https://blog.naver.com/kyundotcom",
-      "category": "음식점>브런치",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 내수동 110-48 1층",
-      "roadAddress": "서울특별시 종로구 경희궁2길 7 1층",
-      "mapx": "1269709765",
-      "mapy": "375728521"
+      "mapx": "1269735526",
+      "mapy": "375742488"
     }
   ]
 }

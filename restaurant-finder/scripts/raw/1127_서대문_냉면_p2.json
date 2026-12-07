@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:14:57 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:13:18 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -16,17 +16,6 @@
       "mapy": "375659401"
     },
     {
-      "title": "이설면옥 남가좌점",
-      "link": "https://youtube.com/channel/UC5LgQzt5KdmGqJTE9ilDDmg?si=WazBs53wl2QSElTK",
-      "category": "한식>냉면",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 서대문구 남가좌동 396 1층 110-3호",
-      "roadAddress": "서울특별시 서대문구 수색로2길 39 1층 110-3호",
-      "mapx": "1269162688",
-      "mapy": "375708805"
-    },
-    {
       "title": "평택고여사집<b>냉면</b>",
       "link": "",
       "category": "한식>냉면",
@@ -36,6 +25,17 @@
       "roadAddress": "서울특별시 서대문구 연희로 81-9",
       "mapx": "1269292870",
       "mapy": "375657029"
+    },
+    {
+      "title": "이설면옥 남가좌점",
+      "link": "https://youtube.com/channel/UC5LgQzt5KdmGqJTE9ilDDmg?si=WazBs53wl2QSElTK",
+      "category": "한식>냉면",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 서대문구 남가좌동 396 1층 110-3호",
+      "roadAddress": "서울특별시 서대문구 수색로2길 39 1층 110-3호",
+      "mapx": "1269162688",
+      "mapy": "375708805"
     },
     {
       "title": "천수<b>냉면</b> 이대점",

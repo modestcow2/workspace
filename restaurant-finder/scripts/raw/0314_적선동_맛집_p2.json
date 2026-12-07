@@ -1,9 +1,20 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:08:36 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:03:11 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
+    {
+      "title": "홈보이서울",
+      "link": "http://www.instagram.com/homeboy_seoul",
+      "category": "중식>중식당",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 적선동 94 1층 홈보이서울",
+      "roadAddress": "서울특별시 종로구 사직로 127-14 1층 홈보이서울",
+      "mapx": "1269730709",
+      "mapy": "375762354"
+    },
     {
       "title": "사직로 서울",
       "link": "https://www.instagram.com/sajikro_seoul",
@@ -16,15 +27,15 @@
       "mapy": "375761905"
     },
     {
-      "title": "홈보이서울",
-      "link": "http://www.instagram.com/homeboy_seoul",
-      "category": "중식>중식당",
+      "title": "파루 닭한마리",
+      "link": "https://www.instagram.com/paru.seoul/",
+      "category": "한식>닭요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 적선동 94 1층 홈보이서울",
-      "roadAddress": "서울특별시 종로구 사직로 127-14 1층 홈보이서울",
-      "mapx": "1269730709",
-      "mapy": "375762354"
+      "address": "서울특별시 종로구 적선동 13-1 1층",
+      "roadAddress": "서울특별시 종로구 사직로 137-11 1층",
+      "mapx": "1269737766",
+      "mapy": "375762128"
     },
     {
       "title": "오커쇼어",
@@ -38,26 +49,15 @@
       "mapy": "375753767"
     },
     {
-      "title": "스타벅스 적선점",
+      "title": "스타벅스 정부서울청사R점",
       "link": "http://www.starbucks.co.kr/",
       "category": "카페,디저트>카페",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 적선동 66 노스게이트빌딩 1층 ()",
-      "roadAddress": "서울특별시 종로구 새문안로5길 55 노스게이트빌딩 1층 (적선동)",
-      "mapx": "1269741245",
-      "mapy": "375752994"
-    },
-    {
-      "title": "인왕산호랭이주막",
-      "link": "https://www.instagram.com/horangejoomak",
-      "category": "음식점>한식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 사직동 262-1 1층",
-      "roadAddress": "서울특별시 종로구 인왕산로 19 1층",
-      "mapx": "1269655596",
-      "mapy": "375756107"
+      "address": "서울특별시 종로구 적선동 156",
+      "roadAddress": "서울특별시 종로구 새문안로5가길 28 (적선동)",
+      "mapx": "1269735526",
+      "mapy": "375742488"
     }
   ]
 }

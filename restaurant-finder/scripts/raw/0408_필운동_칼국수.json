@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:09:21 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:04:20 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -14,17 +14,6 @@
       "roadAddress": "서울특별시 종로구 사직로 101 지하1층",
       "mapx": "1269701158",
       "mapy": "375762596"
-    },
-    {
-      "title": "봉평막국수",
-      "link": "",
-      "category": "한식>막국수",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 필운동 193",
-      "roadAddress": "서울특별시 종로구 자하문로1길 49",
-      "mapx": "1269696998",
-      "mapy": "375768414"
     },
     {
       "title": "서촌칼제비",
@@ -49,15 +38,26 @@
       "mapy": "375765099"
     },
     {
-      "title": "서촌기와집 본점",
-      "link": "http://서촌기와집.com/",
-      "category": "음식점>한식",
+      "title": "봉평막국수",
+      "link": "",
+      "category": "한식>막국수",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 필운동 204-2",
-      "roadAddress": "서울특별시 종로구 자하문로1길 35",
-      "mapx": "1269702575",
-      "mapy": "375765504"
+      "address": "서울특별시 종로구 필운동 193",
+      "roadAddress": "서울특별시 종로구 자하문로1길 49",
+      "mapx": "1269696998",
+      "mapy": "375768414"
+    },
+    {
+      "title": "토방<b>칼국수</b>",
+      "link": "",
+      "category": "한식>칼국수,만두",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 사직동 9",
+      "roadAddress": "서울특별시 종로구 사직로8길 4",
+      "mapx": "1269689428",
+      "mapy": "375744412"
     }
   ]
 }

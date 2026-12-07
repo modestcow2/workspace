@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:14:54 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:13:12 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -14,6 +14,17 @@
       "roadAddress": "서울특별시 서대문구 통일로 161 1F",
       "mapx": "1269640217",
       "mapy": "375682675"
+    },
+    {
+      "title": "도취 하녹식당",
+      "link": "https://app.catchtable.co.kr/ct/shop/dochwi",
+      "category": "음식점>한식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 필운동 118 1층 도취 하녹식당",
+      "roadAddress": "서울특별시 종로구 사직로9가길 12 1층 도취 하녹식당",
+      "mapx": "1269688434",
+      "mapy": "375768396"
     },
     {
       "title": "스시호센",
@@ -38,17 +49,6 @@
       "mapy": "375791432"
     },
     {
-      "title": "설우 서대문점",
-      "link": "",
-      "category": "한식>육류,고기요리",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 평동 222 NH농협 타워 지하 1층 104호 설우 서대문점",
-      "roadAddress": "서울특별시 종로구 통일로 134 NH농협 타워 지하 1층 104호 설우 서대문점",
-      "mapx": "1269662598",
-      "mapy": "375667937"
-    },
-    {
       "title": "우직 경복궁점",
       "link": "https://app.catchtable.co.kr/ct/shop/xuzikx_kbg",
       "category": "한식>소고기구이",
@@ -56,8 +56,8 @@
       "telephone": "",
       "address": "서울특별시 종로구 필운동 153-1 1층 우직",
       "roadAddress": "서울특별시 종로구 자하문로1길 49-4 1층 우직",
-      "mapx": "1269695885",
-      "mapy": "375767578"
+      "mapx": "1269695694",
+      "mapy": "375767742"
     }
   ]
 }

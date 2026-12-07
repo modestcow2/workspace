@@ -1,31 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:09:14 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:04:10 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "칸다소바 경복궁점",
-      "link": "https://litt.ly/kandasoba",
-      "category": "음식점>일식>일본식라면",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 체부동 28-2 1층",
-      "roadAddress": "서울특별시 종로구 자하문로7길 5 1층",
-      "mapx": "1269712623",
-      "mapy": "375782119"
-    },
-    {
-      "title": "애소아소금빵",
-      "link": "https://www.instagram.com/esoa.saltbread",
-      "category": "카페,디저트>베이커리",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 체부동 51 1층",
-      "roadAddress": "서울특별시 종로구 자하문로 7 1층",
-      "mapx": "1269722400",
-      "mapy": "375767339"
-    },
     {
       "title": "솔솥 서촌점",
       "link": "https://youtu.be/WZ2RG7h3GdA?si=fGPFSvl4b6BIswWY",
@@ -34,8 +12,19 @@
       "telephone": "",
       "address": "서울특별시 종로구 체부동 30 1층",
       "roadAddress": "서울특별시 종로구 자하문로 23 1층",
-      "mapx": "1269715199",
-      "mapy": "375780894"
+      "mapx": "1269715056",
+      "mapy": "375781254"
+    },
+    {
+      "title": "오이초이 서촌점",
+      "link": "",
+      "category": "음식점>베트남음식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 체부동 18-9 1층",
+      "roadAddress": "서울특별시 종로구 자하문로7길 19 1층",
+      "mapx": "1269707126",
+      "mapy": "375786417"
     },
     {
       "title": "코피티암 서촌점",
@@ -49,15 +38,26 @@
       "mapy": "375780284"
     },
     {
-      "title": "토속촌 삼계탕",
+      "title": "토속촌삼계탕",
       "link": "http://www.tosokchon.co.kr/",
       "category": "한식>백숙,삼계탕",
       "description": "",
       "telephone": "",
       "address": "서울특별시 종로구 체부동 85-1 토속촌",
       "roadAddress": "서울특별시 종로구 자하문로5길 5 토속촌",
-      "mapx": "1269716148",
-      "mapy": "375776587"
+      "mapx": "1269715865",
+      "mapy": "375776607"
+    },
+    {
+      "title": "도틔대가",
+      "link": "https://catchtable.co.kr/dottydaega",
+      "category": "한식>육류,고기요리",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 체부동 54-1 1층",
+      "roadAddress": "서울특별시 종로구 자하문로1길 6 1층",
+      "mapx": "1269720264",
+      "mapy": "375765472"
     }
   ]
 }

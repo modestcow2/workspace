@@ -1,9 +1,20 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:19:56 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:21:14 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
+    {
+      "title": "온지음 레스토랑",
+      "link": "https://app.catchtable.co.kr/ct/shop/onjiumrestaurant",
+      "category": "음식점>한식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 창성동 17-1 온지음 4층",
+      "roadAddress": "서울특별시 종로구 효자로 49 온지음 4층",
+      "mapx": "1269734438",
+      "mapy": "375804848"
+    },
     {
       "title": "사랑방손<b>칼국수</b>",
       "link": "",
@@ -14,6 +25,17 @@
       "roadAddress": "서울특별시 종로구 자하문로24길 41-42 B1, 1층",
       "mapx": "1269725749",
       "mapy": "375825416"
+    },
+    {
+      "title": "삼봉도담",
+      "link": "https://sambongdodam.com",
+      "category": "한식>칼국수,만두",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 견지동 110-34 1층",
+      "roadAddress": "서울특별시 종로구 우정국로 45-5 1층",
+      "mapx": "1269825289",
+      "mapy": "375729806"
     },
     {
       "title": "황생가<b>칼국수</b>",
@@ -36,28 +58,6 @@
       "roadAddress": "서울특별시 종로구 사직로 105 1층",
       "mapx": "1269705376",
       "mapy": "375762516"
-    },
-    {
-      "title": "삼봉도담",
-      "link": "https://sambongdodam.com",
-      "category": "한식>칼국수,만두",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 견지동 110-34 1층",
-      "roadAddress": "서울특별시 종로구 우정국로 45-5 1층",
-      "mapx": "1269825289",
-      "mapy": "375729806"
-    },
-    {
-      "title": "체부동잔치집",
-      "link": "",
-      "category": "한식>국수",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 체부동 190",
-      "roadAddress": "서울특별시 종로구 자하문로1길 16",
-      "mapx": "1269715263",
-      "mapy": "375765394"
     }
   ]
 }

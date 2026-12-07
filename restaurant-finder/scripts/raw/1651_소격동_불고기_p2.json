@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:19:03 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:19:48 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "편안한집",
-      "link": "https://ahome.imweb.me/",
-      "category": "한식>한정식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 삼청동 27-3",
-      "roadAddress": "서울특별시 종로구 북촌로 133",
-      "mapx": "1269833492",
-      "mapy": "375873030"
-    },
     {
       "title": "청수정",
       "link": "http://www.instagram.com/cheongsoojung",
@@ -27,15 +16,15 @@
       "mapy": "375835571"
     },
     {
-      "title": "꿀밥상",
-      "link": "",
+      "title": "편안한집",
+      "link": "https://ahome.imweb.me/",
       "category": "한식>한정식",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 삼청동 98-1 1층",
-      "roadAddress": "서울특별시 종로구 삼청로 101 1층",
-      "mapx": "1269818749",
-      "mapy": "375844611"
+      "address": "서울특별시 종로구 삼청동 27-3",
+      "roadAddress": "서울특별시 종로구 북촌로 133",
+      "mapx": "1269833492",
+      "mapy": "375873030"
     },
     {
       "title": "청국장밥",
@@ -58,6 +47,17 @@
       "roadAddress": "서울특별시 종로구 삼청로 136-1",
       "mapx": "1269818766",
       "mapy": "375874830"
+    },
+    {
+      "title": "만수의정원",
+      "link": "",
+      "category": "음식점>한식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 소격동 24-1",
+      "roadAddress": "서울특별시 종로구 북촌로5가길 35-2",
+      "mapx": "1269814047",
+      "mapy": "375810569"
     }
   ]
 }

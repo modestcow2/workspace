@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:01 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:13:22 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -16,26 +16,26 @@
       "mapy": "375725288"
     },
     {
-      "title": "박만배아리랑<b>보쌈</b> 연희점",
-      "link": "",
-      "category": "한식>족발,보쌈",
+      "title": "사조미가",
+      "link": "http://www.sajomiga.co.kr/",
+      "category": "한식>한정식",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 연희동 193-10 1층좌측호",
-      "roadAddress": "서울특별시 서대문구 연희맛로 2-3 1층좌측호",
-      "mapx": "1269285120",
-      "mapy": "375657431"
+      "address": "서울특별시 서대문구 충정로2가 157 사조빌딩 2층",
+      "roadAddress": "서울특별시 서대문구 통일로 107-39 사조빌딩 2층",
+      "mapx": "1269665726",
+      "mapy": "375644100"
     },
     {
-      "title": "온방샤브칼국수",
-      "link": "https://catchtable.co.kr/OnbangShabu",
+      "title": "양은이네 아현점",
+      "link": "",
       "category": "음식점>한식",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 창천동 57-9 2층 온방샤브칼국수",
-      "roadAddress": "서울특별시 서대문구 연세로5나길 6 2층 온방샤브칼국수",
-      "mapx": "1269359239",
-      "mapy": "375570074"
+      "address": "서울특별시 서대문구 북아현동 220-14 2층",
+      "roadAddress": "서울특별시 서대문구 신촌로 235 2층",
+      "mapx": "1269521673",
+      "mapy": "375574451"
     },
     {
       "title": "종로<b>보쌈</b>",
@@ -49,15 +49,15 @@
       "mapy": "375653260"
     },
     {
-      "title": "사조미가",
-      "link": "http://www.sajomiga.co.kr/",
-      "category": "한식>한정식",
+      "title": "족발부심 신촌점",
+      "link": "https://www.족발부심.kr/",
+      "category": "한식>족발,보쌈",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 충정로2가 157 사조빌딩 2층",
-      "roadAddress": "서울특별시 서대문구 통일로 107-39 사조빌딩 2층",
-      "mapx": "1269665726",
-      "mapy": "375644100"
+      "address": "서울특별시 서대문구 창천동 53-3 1층 104호",
+      "roadAddress": "서울특별시 서대문구 연세로9길 37 1층 104호",
+      "mapx": "1269345458",
+      "mapy": "375586071"
     }
   ]
 }

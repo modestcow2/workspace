@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:08:43 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:03:21 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -14,6 +14,17 @@
       "roadAddress": "서울특별시 종로구 사직로 105 1층",
       "mapx": "1269705376",
       "mapy": "375762516"
+    },
+    {
+      "title": "몰림",
+      "link": "https://app.catchtable.co.kr/ct/shop/mollim",
+      "category": "술집>맥주,호프",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 내자동 146 몰림",
+      "roadAddress": "서울특별시 종로구 사직로10길 5 몰림",
+      "mapx": "1269705040",
+      "mapy": "375756787"
     },
     {
       "title": "<b>내자동</b> 효자국수",
@@ -36,17 +47,6 @@
       "roadAddress": "서울특별시 종로구 사직로8길 4",
       "mapx": "1269689428",
       "mapy": "375744412"
-    },
-    {
-      "title": "황생가<b>칼국수</b>",
-      "link": "http://황생가칼국수.com",
-      "category": "한식>칼국수,만두",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 소격동 84",
-      "roadAddress": "서울특별시 종로구 북촌로5길 78",
-      "mapx": "1269806900",
-      "mapy": "375801317"
     },
     {
       "title": "삼봉도담",

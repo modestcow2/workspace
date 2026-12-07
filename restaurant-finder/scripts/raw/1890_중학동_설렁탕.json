@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:20:53 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:22:44 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -16,17 +16,6 @@
       "mapy": "375727663"
     },
     {
-      "title": "종로<b>설렁탕</b>",
-      "link": "",
-      "category": "한식>곰탕,설렁탕",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 종로3가 107-1",
-      "roadAddress": "서울특별시 종로구 종로 110-1",
-      "mapx": "1269898070",
-      "mapy": "375699371"
-    },
-    {
       "title": "신가원 <b>설렁탕</b>",
       "link": "",
       "category": "한식>곰탕,설렁탕",
@@ -38,8 +27,19 @@
       "mapy": "375670246"
     },
     {
+      "title": "종로<b>설렁탕</b>",
+      "link": "",
+      "category": "한식>곰탕,설렁탕",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 종로3가 107-1",
+      "roadAddress": "서울특별시 종로구 종로 110-1",
+      "mapx": "1269898070",
+      "mapy": "375699371"
+    },
+    {
       "title": "은설<b>설렁탕</b>",
-      "link": "https://youtube.com/@eunsul_foodie",
+      "link": "https://www.facebook.com/lee.jaehyun3154",
       "category": "음식점>한식",
       "description": "",
       "telephone": "",
@@ -49,15 +49,15 @@
       "mapy": "375816001"
     },
     {
-      "title": "흥진옥",
+      "title": "우촌",
       "link": "",
-      "category": "한식>해장국",
+      "category": "한식>소고기구이",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 청진동 142-1",
-      "roadAddress": "서울특별시 종로구 종로5길 19-12",
-      "mapx": "1269802523",
-      "mapy": "375713900"
+      "address": "서울특별시 중구 저동2가 10 1층 우촌",
+      "roadAddress": "서울특별시 중구 을지로12길 24 1층 우촌",
+      "mapx": "1269908043",
+      "mapy": "375652689"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:19:00 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:19:42 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
     {
       "title": "스낵서울",
-      "link": "https://www.instagram.com/snackseoul",
+      "link": "https://www.snack-seoul.com/",
       "category": "음식점>한식",
       "description": "",
       "telephone": "",
@@ -49,15 +49,15 @@
       "mapy": "375793416"
     },
     {
-      "title": "꼬소한부뚜막 광화문광장점",
+      "title": "오성방앗간떡볶이 종로점",
       "link": "",
-      "category": "분식>종합분식",
+      "category": "분식>떡볶이",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 도렴동 150-1 1층",
-      "roadAddress": "서울특별시 종로구 세종대로23길 15 1층",
-      "mapx": "1269756633",
-      "mapy": "375715135"
+      "address": "서울특별시 종로구 관철동 7-20 2층,3층",
+      "roadAddress": "서울특별시 종로구 삼일대로 383 2층,3층",
+      "mapx": "1269873976",
+      "mapy": "375688952"
     }
   ]
 }

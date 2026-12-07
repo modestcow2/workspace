@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:18:51 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:19:30 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -33,20 +33,9 @@
       "description": "",
       "telephone": "",
       "address": "서울특별시 종로구 권농동 160 1층",
-      "roadAddress": "서울특별시 종로구 율곡로10길 25-3 1층(권농동)",
+      "roadAddress": "서울특별시 종로구 율곡로10길 25-3 1층",
       "mapx": "1269912236",
       "mapy": "375764860"
-    },
-    {
-      "title": "냐항in안국",
-      "link": "https://www.instagram.com/nhahang_anguk",
-      "category": "음식점>베트남음식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 안국동 65-1 1층",
-      "roadAddress": "서울특별시 종로구 윤보선길 34-1 1층",
-      "mapx": "1269839227",
-      "mapy": "375776536"
     },
     {
       "title": "띤띤 SFC",
@@ -58,6 +47,17 @@
       "roadAddress": "서울특별시 중구 세종대로 136 SFCMALL B2",
       "mapx": "1269782820",
       "mapy": "375684612"
+    },
+    {
+      "title": "깐깐 스타필드애비뉴 그랑서울점",
+      "link": "https://app.catchtable.co.kr/ct/shop/canhcanhgranseoul?from=share&type=DINING",
+      "category": "음식점>베트남음식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 청진동 70 지하1층,지하116호",
+      "roadAddress": "서울특별시 종로구 종로 33 지하1층,지하116호",
+      "mapx": "1269814392",
+      "mapy": "375709600"
     }
   ]
 }

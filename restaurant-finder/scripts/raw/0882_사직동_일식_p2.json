@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:13:02 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:10:14 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -14,6 +14,17 @@
       "roadAddress": "서울특별시 종로구 경희궁길 41 1층 도토리브라더스",
       "mapx": "1269692709",
       "mapy": "375729254"
+    },
+    {
+      "title": "오봉카츠",
+      "link": "https://www.instagram.com/aubonkatsu",
+      "category": "음식점>일식>일식당",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 체부동 125-2 1층",
+      "roadAddress": "서울특별시 종로구 자하문로5길 24-1 1층",
+      "mapx": "1269704883",
+      "mapy": "375777902"
     },
     {
       "title": "시카노이에",
@@ -38,26 +49,15 @@
       "mapy": "375784252"
     },
     {
-      "title": "쇼쿠도 합",
-      "link": "https://app.catchtable.co.kr/ct/shop/shokudo_hab",
+      "title": "일품 광화문2호점",
+      "link": "https://www.instagram.com/ilpum0200",
       "category": "음식점>일식>일식당",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 적선동 15 1층",
-      "roadAddress": "서울특별시 종로구 사직로 137-17 1층",
-      "mapx": "1269735847",
-      "mapy": "375763322"
-    },
-    {
-      "title": "오봉카츠",
-      "link": "https://www.instagram.com/aubonkatsu",
-      "category": "음식점>일식>일식당",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 체부동 125-2 1층",
-      "roadAddress": "서울특별시 종로구 자하문로5길 24-1 1층",
-      "mapx": "1269704883",
-      "mapy": "375777902"
+      "address": "서울특별시 종로구 내수동 167 대우빌딩 복합동 지하1층 115-1, 115-2호",
+      "roadAddress": "서울특별시 종로구 새문안로3길 30 대우빌딩 복합동 지하1층 115-1, 115-2호",
+      "mapx": "1269733705",
+      "mapy": "375727373"
     }
   ]
 }

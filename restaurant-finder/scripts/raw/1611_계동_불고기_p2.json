@@ -1,12 +1,12 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:18:44 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:19:18 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
     {
       "title": "애호락 안국본점",
-      "link": "",
+      "link": "https://www.instagram.com/aehorock",
       "category": "음식점>한식",
       "description": "",
       "telephone": "",
@@ -17,14 +17,14 @@
     },
     {
       "title": "꽃밥에피다 북촌 친환경 그로서란트",
-      "link": "https://smartstore.naver.com/goodbab7",
+      "link": "https://goodbabstory.imweb.me/?redirect=no",
       "category": "음식점>한식",
       "description": "",
       "telephone": "",
       "address": "서울특별시 종로구 가회동 170-4 1층",
       "roadAddress": "서울특별시 종로구 북촌로 39 1층",
-      "mapx": "1269847797",
-      "mapy": "375802375"
+      "mapx": "1269848089",
+      "mapy": "375802965"
     },
     {
       "title": "순이네가게",
@@ -49,15 +49,15 @@
       "mapy": "375794571"
     },
     {
-      "title": "고궁의아침 서울대병원",
-      "link": "https://blog.naver.com/gogungmorning",
-      "category": "한식>육류,고기요리",
+      "title": "남포면옥",
+      "link": "",
+      "category": "한식>냉면",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 원남동 118-1 고궁의아침 서울대병원",
-      "roadAddress": "서울특별시 종로구 창경궁로 158 고궁의아침 서울대병원",
-      "mapx": "1269975450",
-      "mapy": "375762428"
+      "address": "서울특별시 중구 다동 121-4",
+      "roadAddress": "서울특별시 중구 을지로3길 24",
+      "mapx": "1269815998",
+      "mapy": "375671396"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:16:24 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:15:35 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -7,24 +7,13 @@
     {
       "title": "잘빠진메밀 <b>을지로</b>직영점",
       "link": "https://www.instagram.com/jalppajin_hipjiro",
-      "category": "한식>막국수",
+      "category": "음식점>한식",
       "description": "",
       "telephone": "",
       "address": "서울특별시 중구 을지로4가 75 1층",
       "roadAddress": "서울특별시 중구 창경궁로5길 7 1층",
       "mapx": "1269975838",
       "mapy": "375671481"
-    },
-    {
-      "title": "평래옥",
-      "link": "",
-      "category": "음식점>한식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 중구 저동2가 18-1",
-      "roadAddress": "서울특별시 중구 마른내로 21-1",
-      "mapx": "1269903879",
-      "mapy": "375649010"
     },
     {
       "title": "꾸왁칼국수",
@@ -47,6 +36,17 @@
       "roadAddress": "서울특별시 중구 을지로 114 1층",
       "mapx": "1269904676",
       "mapy": "375661005"
+    },
+    {
+      "title": "오구반점",
+      "link": "",
+      "category": "중식>중식당",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 중구 을지로3가 5-9",
+      "roadAddress": "서울특별시 중구 수표로 60",
+      "mapx": "1269898496",
+      "mapy": "375665179"
     },
     {
       "title": "안동장",

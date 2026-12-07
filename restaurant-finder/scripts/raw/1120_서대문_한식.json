@@ -1,23 +1,34 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:14:54 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:13:12 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
     {
-      "title": "유닭스토리 닭한마리 신촌점",
-      "link": "https://blog.naver.com/hotjazz22",
-      "category": "한식>닭요리",
+      "title": "리정원 연희점",
+      "link": "",
+      "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 창천동 18-72 1층",
-      "roadAddress": "서울특별시 서대문구 연세로4길 7 1층",
-      "mapx": "1269374476",
-      "mapy": "375570470"
+      "address": "서울특별시 서대문구 연희동 193-16",
+      "roadAddress": "서울특별시 서대문구 연희맛로 4",
+      "mapx": "1269286012",
+      "mapy": "375658224"
+    },
+    {
+      "title": "사조미가",
+      "link": "http://www.sajomiga.co.kr/",
+      "category": "한식>한정식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 서대문구 충정로2가 157 사조빌딩 2층",
+      "roadAddress": "서울특별시 서대문구 통일로 107-39 사조빌딩 2층",
+      "mapx": "1269665726",
+      "mapy": "375644100"
     },
     {
       "title": "쟁반집8292 신촌점",
-      "link": "http://www.jbj8292.com",
+      "link": "",
       "category": "음식점>한식>육류,고기요리",
       "description": "",
       "telephone": "",
@@ -25,17 +36,6 @@
       "roadAddress": "서울특별시 서대문구 연세로4길 27 1층",
       "mapx": "1269382224",
       "mapy": "375575882"
-    },
-    {
-      "title": "등촌샤브칼국수 신촌점",
-      "link": "",
-      "category": "음식점>한식>칼국수,만두",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 서대문구 창천동 4-77 1층 등촌샤브칼국수 신촌점",
-      "roadAddress": "서울특별시 서대문구 신촌역로 43 1층 등촌샤브칼국수 신촌점",
-      "mapx": "1269407741",
-      "mapy": "375589692"
     },
     {
       "title": "돈뼈공방",
@@ -49,15 +49,15 @@
       "mapy": "375590167"
     },
     {
-      "title": "연희보리밥",
-      "link": "https://www.instagram.com/boribab_official",
-      "category": "음식점>한식",
+      "title": "등촌샤브칼국수 신촌점",
+      "link": "https://www.tabling.co.kr/restaurant/12940",
+      "category": "음식점>한식>칼국수,만두",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 서대문구 연희동 132-51 1층 연희보리밥",
-      "roadAddress": "서울특별시 서대문구 연희맛로 33 1층 연희보리밥",
-      "mapx": "1269306323",
-      "mapy": "375679590"
+      "address": "서울특별시 서대문구 창천동 4-77 1층 등촌샤브칼국수 신촌점",
+      "roadAddress": "서울특별시 서대문구 신촌역로 43 1층 등촌샤브칼국수 신촌점",
+      "mapx": "1269407741",
+      "mapy": "375589692"
     }
   ]
 }

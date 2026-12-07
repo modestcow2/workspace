@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:18:06 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:18:19 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -27,15 +27,15 @@
       "mapy": "375687918"
     },
     {
-      "title": "육미안 혜화점",
-      "link": "https://app.catchtable.co.kr/ct/shop/yookmian",
-      "category": "한식>소고기구이",
+      "title": "온점 을지로점",
+      "link": "https://www.instagram.com/onjeom.seoul",
+      "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 종로구 명륜2가 182-1 1층 육미안",
-      "roadAddress": "서울특별시 종로구 창경궁로 246-4 1층 육미안",
-      "mapx": "1269993945",
-      "mapy": "375832566"
+      "address": "서울특별시 중구 을지로1가 87 지1층",
+      "roadAddress": "서울특별시 중구 을지로 29 지1층",
+      "mapx": "1269810422",
+      "mapy": "375664910"
     },
     {
       "title": "전설의우대<b>갈비</b> 서울시청직영점",
@@ -49,15 +49,15 @@
       "mapy": "375669879"
     },
     {
-      "title": "온점 을지로점",
-      "link": "https://www.instagram.com/onjeom.seoul",
+      "title": "을지로 전주옥",
+      "link": "",
       "category": "한식>육류,고기요리",
       "description": "",
       "telephone": "",
-      "address": "서울특별시 중구 을지로1가 87 지1층",
-      "roadAddress": "서울특별시 중구 을지로 29 지1층",
-      "mapx": "1269810422",
-      "mapy": "375664910"
+      "address": "서울특별시 중구 을지로2가 101-11 1층",
+      "roadAddress": "서울특별시 중구 을지로 101 1층",
+      "mapx": "1269891709",
+      "mapy": "375663605"
     }
   ]
 }

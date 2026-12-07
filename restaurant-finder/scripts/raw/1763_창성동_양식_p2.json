@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:19:54 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:21:11 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "두오모",
-      "link": "https://catchtable.co.kr/duomo",
-      "category": "음식점>이탈리아음식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 효자동 40-2 1층",
-      "roadAddress": "서울특별시 종로구 자하문로16길 5 1층",
-      "mapx": "1269715675",
-      "mapy": "375816121"
-    },
     {
       "title": "푸페또클럽",
       "link": "https://www.instagram.com/pupettoclub?igsh=MWJ2OHBqaGFocjI5YQ%3D%3D&utm_source=qr",
@@ -27,17 +16,6 @@
       "mapy": "375805566"
     },
     {
-      "title": "까델루뽀",
-      "link": "https://app.catchtable.co.kr/ct/shop/CadelLupoJongno",
-      "category": "음식점>이탈리아음식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 효자동 39-1",
-      "roadAddress": "서울특별시 종로구 자하문로16길 5-5",
-      "mapx": "1269714259",
-      "mapy": "375818165"
-    },
-    {
       "title": "동남",
       "link": "",
       "category": "음식점>양식",
@@ -47,6 +25,28 @@
       "roadAddress": "서울특별시 종로구 자하문로 42-1 1층",
       "mapx": "1269715802",
       "mapy": "375798736"
+    },
+    {
+      "title": "두오모",
+      "link": "https://catchtable.co.kr/duomo",
+      "category": "음식점>이탈리아음식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 효자동 40-2 1층",
+      "roadAddress": "서울특별시 종로구 자하문로16길 5 1층",
+      "mapx": "1269715675",
+      "mapy": "375816121"
+    },
+    {
+      "title": "까델루뽀",
+      "link": "https://app.catchtable.co.kr/ct/shop/CadelLupoJongno",
+      "category": "음식점>이탈리아음식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 효자동 39-1",
+      "roadAddress": "서울특별시 종로구 자하문로16길 5-5",
+      "mapx": "1269714259",
+      "mapy": "375818165"
     },
     {
       "title": "물랑",

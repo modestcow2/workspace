@@ -1,20 +1,9 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:17:26 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:17:14 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
-    {
-      "title": "장수<b>삼계탕</b>",
-      "link": "",
-      "category": "한식>백숙,삼계탕",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 수송동 80-6 석탄회관빌딩",
-      "roadAddress": "서울특별시 종로구 종로5길 58 석탄회관빌딩",
-      "mapx": "1269804260",
-      "mapy": "375729490"
-    },
     {
       "title": "VIP참치 종로구청점",
       "link": "https://smartstore.naver.com/viptuna_ko",
@@ -38,6 +27,28 @@
       "mapy": "375741620"
     },
     {
+      "title": "장수<b>삼계탕</b>",
+      "link": "",
+      "category": "한식>백숙,삼계탕",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 수송동 80-6 석탄회관빌딩",
+      "roadAddress": "서울특별시 종로구 종로5길 58 석탄회관빌딩",
+      "mapx": "1269804260",
+      "mapy": "375729490"
+    },
+    {
+      "title": "토속집",
+      "link": "",
+      "category": "음식점>한식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 수송동 146-1 이마빌딩",
+      "roadAddress": "서울특별시 종로구 종로1길 42 이마빌딩",
+      "mapx": "1269790740",
+      "mapy": "375739154"
+    },
+    {
       "title": "담소 누룽지백숙",
       "link": "http://instagram.com/",
       "category": "한식>백숙,삼계탕",
@@ -47,17 +58,6 @@
       "roadAddress": "서울특별시 종로구 삼봉로 81 두산위브 파빌리온 지하1층 120호",
       "mapx": "1269817944",
       "mapy": "375723869"
-    },
-    {
-      "title": "토속촌 <b>삼계탕</b>",
-      "link": "http://www.tosokchon.co.kr/",
-      "category": "한식>백숙,삼계탕",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 체부동 85-1 토속촌",
-      "roadAddress": "서울특별시 종로구 자하문로5길 5 토속촌",
-      "mapx": "1269716148",
-      "mapy": "375776587"
     }
   ]
 }

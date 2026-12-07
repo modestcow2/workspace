@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:16:44 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:16:08 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -38,17 +38,6 @@
       "mapy": "375611991"
     },
     {
-      "title": "강가뼈<b>해장국</b>",
-      "link": "",
-      "category": "한식>해장국",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 중구 충무로2가 49-5 1층 강가",
-      "roadAddress": "서울특별시 중구 수표로 15 1층 강가",
-      "mapx": "1269902451",
-      "mapy": "375626004"
-    },
-    {
       "title": "신가원 설렁탕",
       "link": "",
       "category": "한식>곰탕,설렁탕",
@@ -58,6 +47,17 @@
       "roadAddress": "서울특별시 중구 을지로3길 21 신가원설렁탕",
       "mapx": "1269815002",
       "mapy": "375670246"
+    },
+    {
+      "title": "<b>명동</b>집감자탕K-bbq",
+      "link": "",
+      "category": "한식>감자탕",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 중구 을지로2가 199-45 2층",
+      "roadAddress": "서울특별시 중구 명동3길 21 2층",
+      "mapx": "1269834509",
+      "mapy": "375646982"
     }
   ]
 }

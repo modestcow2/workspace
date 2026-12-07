@@ -1,30 +1,63 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:08:01 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:02:14 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
   "items": [
     {
-      "title": "영칼로리<b>포케</b>&amp;샐러드 대전둔산점",
-      "link": "https://www.instagram.com/youngkcal_dunsan",
+      "title": "그리너 남대문점",
+      "link": "",
       "category": "도시락,컵밥>다이어트,샐러드",
       "description": "",
       "telephone": "",
-      "address": "대전광역시 서구 둔산동 1358 109호",
-      "roadAddress": "대전광역시 서구 둔산로51번길 30 109호",
-      "mapx": "1273805555",
-      "mapy": "363527058"
+      "address": "서울특별시 중구 남대문로4가 20-15 1층",
+      "roadAddress": "서울특별시 중구 남대문로 6 1층",
+      "mapx": "1269764084",
+      "mapy": "375603412"
     },
     {
-      "title": "슬로우캘리 둔산점 <b>포케</b>그릴&amp;샐러드",
-      "link": "https://blog.naver.com/slowcali_dunsan/223278572820",
+      "title": "훅트<b>포케</b> 을지로점",
+      "link": "https://www.hookedpoke.co.kr/",
       "category": "도시락,컵밥>다이어트,샐러드",
       "description": "",
       "telephone": "",
-      "address": "대전광역시 서구 둔산동 1006 1층 103호 슬로우캘리 대전둔산점",
-      "roadAddress": "대전광역시 서구 둔산로31번길 50 1층 103호 슬로우캘리 대전둔산점",
-      "mapx": "1273779111",
-      "mapy": "363539458"
+      "address": "서울특별시 중구 을지로2가 101-30 1층 훅트",
+      "roadAddress": "서울특별시 중구 삼일대로12길 18 1층 훅트",
+      "mapx": "1269887654",
+      "mapy": "375666400"
+    },
+    {
+      "title": "폴인<b>포케</b> 서울시청점",
+      "link": "https://fallinpoke.com",
+      "category": "도시락,컵밥>다이어트,샐러드",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 중구 북창동 71-2 2층",
+      "roadAddress": "서울특별시 중구 남대문로1길 30 2층",
+      "mapx": "1269775280",
+      "mapy": "375623366"
+    },
+    {
+      "title": "올라<b>포케</b> 광화문점",
+      "link": "",
+      "category": "도시락,컵밥>다이어트,샐러드",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 당주동 5 지하1층 제41호, 43호",
+      "roadAddress": "서울특별시 종로구 새문안로5길 19 지하1층 제41호, 43호",
+      "mapx": "1269743109",
+      "mapy": "375720320"
+    },
+    {
+      "title": "르베지왕 을지공간",
+      "link": "http://www.levegiwang.com/",
+      "category": "도시락,컵밥>다이어트,샐러드",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 중구 다동 116 2층",
+      "roadAddress": "서울특별시 중구 남대문로9길 10 2층",
+      "mapx": "1269818830",
+      "mapy": "375668000"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:08:50 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:03:33 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -27,6 +27,17 @@
       "mapy": "375752478"
     },
     {
+      "title": "태하 서촌",
+      "link": "https://www.instagram.com/taeha_seochon",
+      "category": "술집>와인",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 종로구 내자동 3-1 1층",
+      "roadAddress": "서울특별시 종로구 자하문로1길 7-1 1층",
+      "mapx": "1269719398",
+      "mapy": "375764615"
+    },
+    {
       "title": "오빈스",
       "link": "https://www.instagram.com/obins1000",
       "category": "음식점>이탈리아음식",
@@ -47,17 +58,6 @@
       "roadAddress": "서울특별시 종로구 사직로 115",
       "mapx": "1269714822",
       "mapy": "375762373"
-    },
-    {
-      "title": "소박한집",
-      "link": "",
-      "category": "음식점>한식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 종로구 사직동 9 풍림스페이스본 지하1층 124호",
-      "roadAddress": "서울특별시 종로구 사직로8길 4 풍림스페이스본 지하1층 124호",
-      "mapx": "1269686008",
-      "mapy": "375744035"
     }
   ]
 }

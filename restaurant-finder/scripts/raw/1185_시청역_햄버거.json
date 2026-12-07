@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:25 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:14:00 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -38,6 +38,17 @@
       "mapy": "375681229"
     },
     {
+      "title": "퍼스트플로어 남대문",
+      "link": "https://blog.naver.com/fraserplace_hotel",
+      "category": "음식점>양식",
+      "description": "",
+      "telephone": "",
+      "address": "서울특별시 중구 남대문로4가 17-7",
+      "roadAddress": "서울특별시 중구 세종대로 58",
+      "mapx": "1269764259",
+      "mapy": "375612335"
+    },
+    {
       "title": "맥도날드 서울시청점",
       "link": "https://www.mcdonalds.co.kr/",
       "category": "양식>햄버거",
@@ -47,17 +58,6 @@
       "roadAddress": "서울특별시 중구 남대문로9길 51 효덕빌딩",
       "mapx": "1269793605",
       "mapy": "375668620"
-    },
-    {
-      "title": "다운타우너 광화문",
-      "link": "http://downtowner.co.kr/info",
-      "category": "음식점>양식>햄버거",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 중구 태평로1가 84 SFC몰 B1층 다운타우너 광화문",
-      "roadAddress": "서울특별시 중구 세종대로 136 SFC몰 B1층 다운타우너 광화문",
-      "mapx": "1269782701",
-      "mapy": "375684246"
     }
   ]
 }

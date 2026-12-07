@@ -1,5 +1,5 @@
 {
-  "lastBuildDate": "Fri, 13 Mar 2026 22:15:43 +0900",
+  "lastBuildDate": "Mon, 07 Dec 2026 22:14:30 +0900",
   "total": 5,
   "start": 1,
   "display": 5,
@@ -27,17 +27,6 @@
       "mapy": "375673665"
     },
     {
-      "title": "오드하우스",
-      "link": "https://www.instagram.com/odd_haus",
-      "category": "음식점>양식",
-      "description": "",
-      "telephone": "",
-      "address": "서울특별시 중구 정동 1-28 신아기념관 G층",
-      "roadAddress": "서울특별시 중구 정동길 33 신아기념관 G층",
-      "mapx": "1269721868",
-      "mapy": "375662530"
-    },
-    {
       "title": "에이<b>스테이크</b> 인천구월본점",
       "link": "https://app.catchtable.co.kr/ct/shop/asteak",
       "category": "음식점>양식",
@@ -47,6 +36,17 @@
       "roadAddress": "인천광역시 남동구 미래로 42 1층 112호",
       "mapx": "1267059831",
       "mapy": "374536761"
+    },
+    {
+      "title": "필<b>스테이크</b>",
+      "link": "",
+      "category": "음식점>양식",
+      "description": "",
+      "telephone": "",
+      "address": "경기도 김포시 사우동 960 1층 101호",
+      "roadAddress": "경기도 김포시 돌문로62번길 37 1층 101호",
+      "mapx": "1267163649",
+      "mapy": "376212547"
     },
     {
       "title": "바람이분다 구리본점",
